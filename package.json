@@ -1,9 +1,9 @@
 {
-    "name": "NW.JS JSADDLE Demo",
+    "name": "Haskell Editor Setup",
     "main": "index.html",
     "window": {
-        "title": "NW.JS JSADDLE Demo",
-        "width": 800,
-        "height": 600
+        "title": "Haskell Editor Setup",
+        "width": 900,
+        "height": 640
     }
 }
